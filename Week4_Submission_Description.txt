@@ -1,0 +1,36 @@
+Week 4 – Comprehensive Data Analysis Reporting and Presentation
+
+Project Overview
+
+This final week integrates the data cleaning, exploratory data analysis, visualization, statistical analysis, and predictive modeling tasks completed during Weeks 1, 2, and 3.
+
+Objectives
+
+- Consolidate previous analytical work into one comprehensive report.
+- Explain data preparation and cleaning methodology.
+- Present meaningful visualizations and statistical findings.
+- Demonstrate multiple linear regression and model evaluation.
+- Discuss limitations, challenges, and future improvements.
+
+Files Included
+
+- "Week4_Comprehensive_Final_Data_Analysis_Report.docx" – Detailed final internship report.
+- "week4_integrated_iris_analysis.R" – Integrated and annotated R script.
+- "figures/" – Graphs and visualizations supporting the analysis.
+
+Dataset
+
+Fisher's Iris Dataset containing 150 observations, three species, and four numerical measurement variables.
+
+Tools and Technologies
+
+- R Programming
+- RStudio
+- Statistical Analysis
+- Data Visualization
+- Multiple Linear Regression
+- Five-Fold Cross-Validation
+
+Conclusion
+
+This project demonstrates an integrated data analysis workflow and highlights the importance of data-driven insights, statistical interpretation, predictive modeling, and reproducible analysis.
